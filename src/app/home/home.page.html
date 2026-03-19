@@ -1,17 +1,74 @@
 <ion-content [fullscreen]="true">
 
-    <ion-row *ngFor="let tarefa of this.projeto">
-        <ion-col>Descrição: {{ tarefa.descricao }} </ion-col>
-        <ion-col>Local: {{ tarefa.local }}</ion-col>
-        <ion-col>Hora_início: {{ tarefa.hora_inicio }}</ion-col>
-        <ion-col>Hora_final: {{ tarefa.hora_final }}</ion-col>
-        <ion-col *ngIf="tarefa.status == 'em espera'" style="color: yellow">Status: {{ tarefa.status }}</ion-col>
-        <ion-col *ngIf="tarefa.status == 'concluido'" style="color: green">Status: {{ tarefa.status }}</ion-col>
-        <ion-col *ngIf="tarefa.status == 'em progresso'" style="color: blue">Status: {{ tarefa.status }}</ion-col>
-    </ion-row>
+    <!-- menu hamburguinho, três riscos -->
+    <ion-menu contentId="main-content">
+        <ion-header>
+            <ion-toolbar>
+                <ion-title>Configurar Perfil</ion-title>
+            </ion-toolbar>
+        </ion-header>
+        <ion-content class="ion-padding">
+            <ion-row>
+                <ion-col size="3">
+                    <ion-avatar>
+                        <img src="data:image/jpeg;base64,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" alt="">
+                    </ion-avatar>
+                </ion-col>
+                <ion-col size="9">
+                    <ion-item>
+                        <ion-label>
+                            <h2>Carmen Sandiego</h2>
+                        </ion-label>
+                    </ion-item>
+                    <ion-item>
+                        <ion-label>
+                            <h3>carmen@gmail</h3>
+                        </ion-label>
+                    </ion-item>
+                    <ion-item>
+                        <ion-label>
+                            <h3>carmen.32</h3>
+                        </ion-label>
+                    </ion-item>
+                </ion-col>
+            </ion-row>
+            <ion-row>
+                <ion-col size="12">
+                    <ion-item>
+                        <ion-icon name="lock-closed" slot="end"></ion-icon>
+                        <ion-label>Alterar Senha</ion-label>
+                    </ion-item>
+                    <ion-item>
+                        <ion-icon name="brush" slot="end"></ion-icon>
+                        <ion-label>Alterar Tema</ion-label>
+                    </ion-item>
+                    <ion-item>
+                       <ion-icon name="cloud-offline" slot="end"></ion-icon>
+                        <ion-label>Desconectar</ion-label>
+                    </ion-item>
+                </ion-col>
+            </ion-row>
+        </ion-content>
+    </ion-menu>
+
+    <!-- tela principal -->
+    <div class="ion-page" id="main-content">
+        <ion-header>
+            <ion-toolbar>
+                <ion-buttons slot="start">
+                    <ion-menu-button></ion-menu-button>
+                </ion-buttons>
+                <ion-title>Página Inicial</ion-title>
+            </ion-toolbar>
+        </ion-header>
+        <ion-content class="ion-padding">
+            <ion-row>
+                <ion-col size="12">
+                    <ion-datetime></ion-datetime>
+                </ion-col>
+            </ion-row>
+        </ion-content>
+    </div>
 
 
-
-    
-    
 </ion-content>
