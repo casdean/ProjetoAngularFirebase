@@ -1,7 +1,47 @@
 <ion-content [fullscreen]="true">
 
- <ng-container *ngFor="let livro of this.livros" >
-    <h1>{{ livro.titulo }}</h1>
- </ng-container>
+   <table border="1">
+      <tr>
+         <th>ISBN</th>
+         <th>TÍTULO</th>
+         <th>CATEGORIA</th>
+         <th>AÇÕES</th>
+      </tr>
+      <ng-container *ngFor="let livro of this.livros">
+         <tr>
+            <td> {{ livro.isbn }}</td>
+            <td> {{ livro.titulo }}</td>
+            <td>
+               <ng-container *ngFor="let categ of livro.categoria">
+                     <ion-label> {{ categ.nome }}</ion-label>
+                     <br>
+               </ng-container>
+            </td>
+            <td>
+               <ion-button>
+                  <ion-icon name="trash-outline"></ion-icon>
+               </ion-button>
+               <ion-button>
+                  <ion-icon name="create-outline"></ion-icon>
+               </ion-button>
+            </td>
+         </tr>
+      </ng-container>
+   </table>
+
+   <table>
+      <tr>
+         <th>PREÇO</th>
+         <th>NOME</th>
+         <th>ORIGEM</th>
+         <th>AÇÕES</th>
+      </tr>
+      <ng-container *ngFor="let produto of this.produtos">
+         <tr>
+            <td> {{ produtos.preco }}</td>
+            <td> {{ produtos.nome }}</td>
+            <td> {{ produtos.origem }}</td>
+            <td>
+   </table>
 
 </ion-content>
