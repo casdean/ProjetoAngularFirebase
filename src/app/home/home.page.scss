@@ -1,43 +1,74 @@
-.imagem-col{
-    background-image: url(https://images.pexels.com/photos/4641045/pexels-photo-4641045.jpeg) ;
+.imagem-col {
+    background-image: url(https://images.pexels.com/photos/4641045/pexels-photo-4641045.jpeg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
 }
 
-.forms-col{
+.forms-col {
     display: flex;
-    align-items: center;
+    flex-direction: column;
     justify-content: center;
-    background-color: aliceblue;
-
+    align-items: center;
+    background-color: rgb(241, 252, 249);
 }
 
-.forms-container{
-   width: 70%;
-   max-width: 400px;
-   text-align: left;
-
+.forms-container {
+    width: 70%;
+    max-width: 400px;
 }
 
-.forms-container h1{
+.forms-container h1 {
     font-size: 40px;
-    padding: 30px;
-    color: black;
+    margin-bottom: 40px;
+    margin-top: 90px;
+    color: #417e3e;
     font-weight: bold;
     text-align: center;
 }
 
-ion-input{
-    margin-bottom: 10px;
+.forms-btn {
+    display: flex;
+    justify-content: center;
+}
+
+p {
+    color: #0a0b0c;
+    text-align: center;
+}
+
+ion-input {
+    margin-bottom: 5px;
     border-bottom: 1px solid;
     color: #1b3e6a;
 }
 
-.btn-principal{
-    --background:#1b3e6a;
-    margin-top: 20px;
-    margin-bottom: 20px;
-    
+ion-button {
+    text-transform: none;
+    width: 150px;
 }
 
+.btn-principal {
+    --background: #417e3e;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    height: 40px;
+    --border-radius: 10px;
+
+}
+
+.twitter {
+    --background: #0d0d0d;
+    --border-radius: 20px;
+}
+
+.facebook {
+    --background: #1b3e6a;
+    --border-radius: 20px;
+}
+
+.google {
+    --background: #a62a2a;
+    --border-radius: 20px;
+    margin-bottom: 25px;
+}

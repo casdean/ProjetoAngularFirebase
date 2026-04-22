@@ -6,29 +6,32 @@
         <ion-col class="forms-col">
 
             <div class="forms-container">
-
                 <h1>Criar Conta</h1>
                 <ion-input placeholder="Nome"></ion-input>
                 <ion-input placeholder="Email"></ion-input>
-                <ion-input placeholder="Senha" type="senha"></ion-input>
-                <ion-input placeholder="Confirmar senha" type="senha"></ion-input>
-                
-                <ion-button class="btn-principal" expand="block" shape="rounded">criar conta</ion-button>
-                <p>fazer login</p>
-
-                <ion-item>
-                    <ion-button class="facebook">facebook</ion-button>
-                </ion-item>
-                <ion-item>
-                    <ion-button class="twitter">twitter</ion-button>
-                </ion-item>
-                <ion-item>
-                    <ion-button class="google">google</ion-button> 
-                </ion-item>
+                <ion-input placeholder="Senha" type="password"></ion-input>
+                <ion-input placeholder="Confirmar senha" type="password"></ion-input>
             </div>
-           
+            <div class="forms-btn">
+                <ion-button class="btn-principal">Criar Conta</ion-button>
+            </div>
+
+            <p>fazer login</p>
+
+            <ion-button shape="round" class="facebook">
+                <ion-icon name="logo-facebook" slot="start"></ion-icon>
+                Facebook
+            </ion-button>
+            <ion-button shape="round" class="twitter">
+                <ion-icon name="logo-twitter" slot="start"></ion-icon>
+                Twitter
+            </ion-button>
+            <ion-button shape="round" class="google">
+                <ion-icon name="logo-google" slot="start"></ion-icon>
+                Google
+            </ion-button>
+
         </ion-col>
     </ion-row>
-    
-    
+
 </ion-content>
