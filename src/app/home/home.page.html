@@ -1,22 +1,32 @@
 <ion-content [fullscreen]="true">
 
     <ion-row class="ion-justify-content-center">
-        <ion-col size="4">
-            <ion-card>
-                <ion-card-content>
-                        {{ this.veiculo.modelo }}
-                    <ion-input [(ngModel)]="this.veiculo.modelo" label="Modelo" labelPlacement="stacked"></ion-input>
-                    <ion-input [(ngModel)]="this.veiculo.marca" label="Marca" labelPlacement="stacked"> </ion-input>
-                    <ion-input [(ngModel)]="this.veiculo.cor" label="Cor" labelPlacement="stacked"></ion-input>
-                    <ion-button color="primary" fill="outlined" (click)="this.adicionar() ">Adicionar</ion-button>
-                </ion-card-content>
-            </ion-card>
-        </ion-col>
+        <ion-col class="imagem-col"></ion-col>
 
-        <ion-col size="4">
-            <ng-container *ngFor="let veiculo of this.concessionaria">
-                <ion-item> {{ veiculo.modelo }} - {{ veiculo.marca }} - {{ veiculo.cor }}</ion-item>
-            </ng-container>
+        <ion-col class="forms-col">
+
+            <div class="forms-container">
+
+                <h1>Criar Conta</h1>
+                <ion-input placeholder="Nome"></ion-input>
+                <ion-input placeholder="Email"></ion-input>
+                <ion-input placeholder="Senha" type="senha"></ion-input>
+                <ion-input placeholder="Confirmar senha" type="senha"></ion-input>
+                
+                <ion-button class="btn-principal" expand="block" shape="rounded">criar conta</ion-button>
+                <p>fazer login</p>
+
+                <ion-item>
+                    <ion-button class="facebook">facebook</ion-button>
+                </ion-item>
+                <ion-item>
+                    <ion-button class="twitter">twitter</ion-button>
+                </ion-item>
+                <ion-item>
+                    <ion-button class="google">google</ion-button> 
+                </ion-item>
+            </div>
+           
         </ion-col>
     </ion-row>
     

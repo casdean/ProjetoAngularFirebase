@@ -1,0 +1,43 @@
+.imagem-col{
+    background-image: url(https://images.pexels.com/photos/4641045/pexels-photo-4641045.jpeg) ;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.forms-col{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: aliceblue;
+
+}
+
+.forms-container{
+   width: 70%;
+   max-width: 400px;
+   text-align: left;
+
+}
+
+.forms-container h1{
+    font-size: 40px;
+    padding: 30px;
+    color: black;
+    font-weight: bold;
+    text-align: center;
+}
+
+ion-input{
+    margin-bottom: 10px;
+    border-bottom: 1px solid;
+    color: #1b3e6a;
+}
+
+.btn-principal{
+    --background:#1b3e6a;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    
+}
+
